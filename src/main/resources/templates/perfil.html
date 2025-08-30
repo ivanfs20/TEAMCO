@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"  xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <title>PERFIL</title>
+    <style>
+        h1{
+            font-size:20px
+        }
+    </style>
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" th:href="@{/home/all}">TEAMCO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" th:href="@{/home/all}">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Proyectos
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" th:href="@{/proyectos/all}">All</a></li>
+                            <li><a class="dropdown-item" href="./proyectos.html">Recientes</a></li>
+                            <li><a class="dropdown-item" href="./proyectos.html">Menos recientes</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="./proyectos.html">Mis proyectos</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Vacantes
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./vacantes.html">All</a></li>
+                            <li><a class="dropdown-item" href="./vacantes.html">Mas solicitadas</a></li>
+                            <li><a class="dropdown-item" href="./vacantes.html">Menos solicitadas</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="./vacantes.html">Mis vacantes</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Postulaciones
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./postulaciones">Pendientes</a></li>
+                            <li><a class="dropdown-item" href="./postulaciones">Aceptadas</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="./postulaciones">Mis postulaciones</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item" style="display:flex; justify-content: flex-end;">
+                        <a class="nav-link active" aria-current="page" href="perfil.html" style="margin-right:2%">NOMBRE DEL USUARIO</a>
+                        <img src="../static/img/spring.png" alt="" width="10%">
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<form style="display:flex; flex-wrap: wrap; margin-top:5%">
+    <div style="width:50%;">
+        <div style="display:flex; justify-content:center">
+            <img src="../static/img/programer.jpeg" alt="" style="border-radius:100%" width="250px" height="250px">
+        </div>
+        <div style="text-align:center; margin-top:4%">
+            <h1>PROYECTOS : </h1>
+            <h1>VACANTES : </h1>
+            <h1>POSTULACIONES : </h1>
+        </div>
+    </div>
+
+    <div style="width:50%; padding:3%">
+        <div style="display:flex; flex-wrap: wrap">
+            <div class="mb-3" style="width:50%">
+                <label for="exampleInputNombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="exampleInputNombre" aria-describedby="emailHelp">
+            </div>
+            <div class="mb-3" style="width:50%">
+                <label for="exampleInputApellido" class="form-label">Apellido</label>
+                <input type="text" class="form-control" id="exampleInputApellido" aria-describedby="emailHelp">
+            </div>
+        </div>
+        <div class="mb-3" style="width:100%">
+            <label for="exampleInputBiografia" class="form-label">Biografia</label>
+            <input type="text" class="form-control" id="exampleInputBiografia" aria-describedby="emailHelp">
+        </div>
+        <div style="display:flex; flex-wrap: wrap">
+            <div class="mb-3" style="width:50%">
+                <label for="exampleInputEmail1" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+            </div>
+            <div class="mb-3" style="width:50%">
+                <label for="exampleInputPassword1" class="form-label">Password</label>
+                <input type="password" class="form-control" id="exampleInputPassword1">
+            </div>
+        </div>
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                <label class="form-check-label" for="exampleCheck1">Check me out</label>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
